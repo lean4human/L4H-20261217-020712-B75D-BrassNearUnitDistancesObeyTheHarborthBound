@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020712-B75D-BrassNearUnitDistancesObeyTheHarborthBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "35a5e52f7c3554278dcaa8b304815cc1ca89f66a11ea4987a9043f90ec36f6cb",
+      "source": {
+        "revision": "f65a1da3f111373f76c028a502fba11cfeb7300c",
+        "path": "README.md",
+        "sha256": "300565f8369aedc32e24e0cbb04a79d9d1dc197eab0321d84d29aaa320a2f4f8",
+        "authors": [
+          "Peter Brass"
+        ],
+        "locator": "Brass, Moser, and Pach, Research Problems in Discrete Geometry (Springer, 2005), Distance Problems, §5.7 Frequent Small Distances and Touching Pairs, printed p. 225, Conjecture 6 (Brass). See printed p. 222 for the touching-pair convention.",
+        "prior_credit": "Peter Brass posed the threshold conjecture in the 2005 book. Heiko Harborth proved the exact unit-contact bound in 1974. Charles Radin and later Giacomo Del Nin and Lucia De Luca proved finite crystallization for distance-weighted soft-disc models."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists a real number $\\varepsilon>0$ such that, for every integer $n\\ge 2$ and every set $S\\subset\\mathbb{R}^2$ of exactly $n$ points with minimum Euclidean distance exactly $1$, the number of unordered pairs $\\{x,y\\}\\subset S$ with $x\\ne y$ and $d(x,y)<1+\\varepsilon$ is at most\n$$\n\\left\\lfloor 3n-\\sqrt{12n-3}\\right\\rfloor.\n$$\n\nThe same $\\varepsilon$ works for every $n$ and every such $S$. The Lean target counts ordered index pairs. Each qualifying unordered pair gives exactly two ordered pairs, $(x,y)$ and $(y,x)$, because the points are distinct and Euclidean distance is symmetric. Its bound is therefore $2\\left\\lfloor 3n-\\sqrt{12n-3}\\right\\rfloor$, with the floor taken before doubling.",
+          "title": "Brass’s conjecture on near-unit distances and the planar contact bound",
+          "value": "The conjecture asks whether the exact planar contact bound survives one fixed positive distance tolerance for every finite size."
+        },
+        "zh": {
+          "statement": "存在一个实数 $\\varepsilon>0$，使得对每个整数 $n\\ge 2$ 和欧氏平面 $\\mathbb{R}^2$ 中每个恰含 $n$ 个点、最小欧氏距离恰为 $1$ 的集合 $S$，满足 $x\\ne y$ 且 $d(x,y)<1+\\varepsilon$ 的无序点对 $\\{x,y\\}\\subset S$ 的数量至多为\n$$\n\\left\\lfloor 3n-\\sqrt{12n-3}\\right\\rfloor.\n$$\n\n同一个 $\\varepsilon$ 适用于所有 $n$ 和所有这样的 $S$。Lean 命题计数的是有序下标对。由于两点互异且欧氏距离对称，每个符合条件的无序点对恰好对应 $(x,y)$ 和 $(y,x)$ 两个有序点对。因此有序计数的上界是 $2\\left\\lfloor 3n-\\sqrt{12n-3}\\right\\rfloor$，先向下取整，再乘以二。",
+          "title": "布拉斯关于近单位距离与平面接触数上界的猜想",
+          "value": "该猜想问是否存在一个固定的正距离容差，使精确的平面接触数上界对所有有限点数仍然成立。"
+        }
+      }
+    }
+  }
 }
